@@ -1,0 +1,174 @@
+No,Kode Kec,Kode Kel,Kelurahan,Kecamatan,Puskesmas,TS-4,TS-3,TS-2,TS-1,TS,ABJ-TS,Label Kelas
+1,33.74.15,33.74.15.1006,Bambankerep,Ngalian,Ngalian,0,0,0,1,3,95.19,Sporadis
+2,33.74.02,33.74.02.1001,Bandarharjo,Semarang Utara,Bandarharjo,4,3,0,0,8,92.82,Sporadis
+3,33.74.05,33.74.05.1010,Bangetayu Kulon,Genuk,Bangetayu,2,6,3,3,0,97.55,Sporadis
+4,33.74.05,33.74.05.1011,Bangetayu Wetan,Genuk,Bangetayu,10,3,2,0,3,97.92,Sporadis
+5,33.74.01,33.74.01.1009,Bangunharjo,Semarang Tengah,Poncol,0,0,0,1,0,97.76,Sporadis
+6,33.74.05,33.74.05.1005,Banjardowo,Genuk,Genuk,1,3,0,1,5,96.28,Sporadis
+7,33.74.11,33.74.11.1005,Banyumanik,Banyumanik,Srondol,10,3,1,6,4,92.01,Endemis
+8,33.74.07,33.74.07.1003,Barusari,Semarang Selatan,Pandanaran,2,0,0,0,1,96.92,Sporadis
+9,33.74.09,33.74.09.1002,Bendan Duwur,Gajah Mungkur,Pegandan,3,1,0,4,3,92.13,Sporadis
+10,33.74.09,33.74.09.1003,Bendan Ngisor,Gajah Mungkur,Pegandan,0,1,0,0,0,93.12,Potensial
+11,33.74.09,33.74.09.1008,Bendungan,Gajah Mungkur,Pegandan,1,1,0,0,0,93.68,Potensial
+12,33.74.15,33.74.15.1003,Beringin,Ngalian,Ngalian,0,2,2,3,3,98.44,Endemis
+13,33.74.13,33.74.13.1009,Bojong Salaman,Semarang Barat,Karangayu,0,2,0,2,1,89.91,Sporadis
+14,33.74.13,33.74.13.1008,Bongsari,Semarang Barat,Ngemplak Simongan,2,9,0,2,5,94.29,Sporadis
+15,33.74.01,33.74.01.1002,Brumbungan,Semarang Tengah,Miroto,1,0,1,0,0,91.69,Sporadis
+16,33.74.14,33.74.14.1002,Bubakan,Mijen,Karangmalang,0,0,0,0,1,94.94,Sporadis
+17,33.74.03,33.74.03.1006,Bugangan,Semarang Timur,Bugangan,0,2,1,2,0,95.4,Sporadis
+18,33.74.02,33.74.02.1002,Bulu Lor,Semarang Utara,Bulu Lor,2,2,0,1,0,98.6,Sporadis
+19,33.74.10,33.74.10.1004,Bulusan,Tembalang,Rowosari,5,4,0,1,0,96.91,Sporadis
+20,33.74.07,33.74.07.1002,Bulustalan,Semarang Selatan,Pandanaran,1,0,0,0,0,95.36,Bebas
+21,33.74.13,33.74.13.1011,Cabean,Semarang Barat,Karangayu,0,0,0,0,0,90.16,Potensial
+22,33.74.08,33.74.08.1001,Candi,Candisari,Kagok,3,0,1,3,2,95.97,Endemis
+23,33.74.14,33.74.14.1001,Cangkiran,Mijen,Mijen,0,0,0,0,0,98.38,Bebas
+24,33.74.12,33.74.12.1012,Cepoko,Gunungpati,Gunung Pati,0,0,0,0,0,89.51,Potensial
+25,33.74.02,33.74.02.1009,Dadapsari,Semarang Utara,Bandarharjo,0,1,0,2,2,91.46,Sporadis
+26,33.74.01,33.74.01.1005,Gabahan,Semarang Tengah,Miroto,2,1,0,0,0,94.74,Potensial
+27,33.74.09,33.74.09.1005,Gajahmungkur,Gajah Mungkur,Pegandan,3,2,5,8,4,94.57,Endemis
+28,33.74.04,33.74.04.1007,Gayamsari,Gayamsari,Gayamsari,3,2,0,3,1,93.93,Sporadis
+29,33.74.05,33.74.05.1006,Gebangsari,Genuk,Genuk,0,0,0,1,0,97.87,Sporadis
+30,33.74.11,33.74.11.1002,Gedawang,Banyumanik,Pudak Payung,4,2,2,4,1,94.9,Endemis
+31,33.74.06,33.74.06.1007,Gemah,Pedurungan,Tlogosari Kulon,9,4,2,7,4,91.51,Endemis
+32,33.74.05,33.74.05.1004,Genuksari,Genuk,Genuk,2,4,0,0,1,96.43,Sporadis
+33,33.74.13,33.74.13.1007,Gisikdrono,Semarang Barat,Lebdosari,1,6,0,0,3,94.33,Sporadis
+34,33.74.15,33.74.15.1001,Gondoriyo,Ngalian,Ngalian,1,3,1,1,0,98.86,Sporadis
+35,33.74.12,33.74.12.1004,Gunungpati,Gunungpati,Gunung Pati,0,0,0,0,0,91.17,Potensial
+36,33.74.11,33.74.11.1003,Jabungan,Banyumanik,Padangsari,0,0,0,1,0,90.4,Sporadis
+37,33.74.01,33.74.01.1003,Jagalan,Semarang Tengah,Miroto,0,0,1,1,0,93.47,Sporadis
+38,33.74.10,33.74.10.1007,Jangli,Tembalang,Kedung Mundu,3,2,3,5,0,93.4,Sporadis
+39,33.74.14,33.74.14.1009,Jatibarang,Mijen,Mijen,0,2,0,1,1,94.21,Sporadis
+40,33.74.08,33.74.08.1002,Jatingaleh,Candisari,Candilama,4,1,0,1,4,80.58,Sporadis
+41,33.74.14,33.74.14.1013,Jatisari,Mijen,Mijen,0,7,0,4,14,98.9,Sporadis
+42,33.74.16,33.74.16.1001,Jerakah,TUGU,Karanganyar,0,0,0,0,2,95.88,Sporadis
+43,33.74.08,33.74.08.1004,Jomblang,Candisari,Candilama,14,10,2,11,2,89.64,Endemis
+44,33.74.13,33.74.13.1006,Kalibanteng Kidul,Semarang Barat,Lebdosari,0,0,0,1,1,93.63,Sporadis
+45,33.74.13,33.74.13.1005,Kalibanteng Kulon,Semarang Barat,Lebdosari,2,0,0,0,2,94.95,Sporadis
+46,33.74.06,33.74.06.1012,Kalicari,Pedurungan,Tlogosari Kulon,0,4,0,4,2,94.75,Sporadis
+47,33.74.04,33.74.04.1002,Kaligawe,Gayamsari,Gayamsari,2,0,0,0,1,94.74,Sporadis
+48,33.74.15,33.74.15.1005,Kalipancur,Ngalian,Purwoyoso,3,0,0,3,3,97.96,Sporadis
+49,33.74.12,33.74.12.1015,Kalisegoro,Gunungpati,Sekaran,0,1,0,0,1,93.69,Sporadis
+50,33.74.08,33.74.08.1003,Kaliwiru,Candisari,Kagok,1,0,0,1,2,84.94,Sporadis
+51,33.74.12,33.74.12.1016,Kandri,Gunungpati,Gunung Pati,1,0,0,1,0,96.24,Sporadis
+52,33.74.01,33.74.01.1012,Karang Kidul,Semarang Tengah,Miroto,0,0,0,1,1,96.18,Sporadis
+53,33.74.03,33.74.03.1010,Karang Tempel,Semarang Timur,Halmahera,1,1,0,1,0,91.54,Sporadis
+54,33.74.03,33.74.03.1009,Karang Turi,Semarang Timur,Halmahera,1,0,0,0,0,89.69,Potensial
+55,33.74.16,33.74.16.1003,Karanganyar,TUGU,Karanganyar,0,0,1,1,0,95.32,Sporadis
+56,33.74.08,33.74.08.1005,Karanganyar Gunung,Candisari,Candilama,5,2,6,5,2,85.4,Endemis
+57,33.74.13,33.74.13.1012,Karangayu,Semarang Barat,Karangayu,0,1,0,2,0,94.05,Sporadis
+58,33.74.14,33.74.14.1003,Karangmalang,Mijen,Karangmalang,0,0,0,1,0,94.64,Sporadis
+59,33.74.09,33.74.09.1001,Karangrejo,Gajah Mungkur,Pegandan,0,1,1,3,0,96.48,Sporadis
+60,33.74.05,33.74.05.1003,Karangroto,Genuk,Bangetayu,5,2,4,1,1,95.71,Endemis
+61,33.74.01,33.74.01.1010,Kauman,Semarang Tengah,Poncol,1,0,0,0,1,96.54,Sporadis
+62,33.74.03,33.74.03.1004,Kebonagung,Semarang Timur,Bugangan,0,0,0,0,0,97.99,Bebas
+63,33.74.10,33.74.10.1009,Kedungmundu,Tembalang,Kedung Mundu,7,7,0,10,4,95.2,Sporadis
+64,33.74.14,33.74.14.1010,Kedungpane,Mijen,Mijen,0,0,0,0,2,94.4,Sporadis
+65,33.74.13,33.74.13.1016,Kembangarum,Semarang Barat,Manyaran,5,2,1,3,5,94.9,Endemis
+66,33.74.01,33.74.01.1006,Kembangsari,Semarang Tengah,Poncol,1,0,0,0,2,94.82,Sporadis
+67,33.74.03,33.74.03.1001,Kemijen,Semarang Timur,Karangdoro,2,2,0,1,1,87.37,Sporadis
+68,33.74.10,33.74.10.1005,Kramas,Tembalang,Rowosari,1,0,1,6,2,97.54,Endemis
+69,33.74.01,33.74.01.1004,Kranggan,Semarang Tengah,Poncol,0,1,0,1,0,95.74,Sporadis
+70,33.74.13,33.74.13.1003,Krapyak,Semarang Barat,Manyaran,0,0,0,0,0,93.38,Potensial
+71,33.74.13,33.74.13.1013,Krobokan,Semarang Barat,Krobokan,2,2,0,2,4,89.82,Sporadis
+72,33.74.05,33.74.05.1002,Kudu,Genuk,Bangetayu,3,5,1,3,1,97.36,Endemis
+73,33.74.02,33.74.02.1005,Kuningan,Semarang Utara,Bandarharjo,0,3,0,3,3,93.06,Sporadis
+74,33.74.07,33.74.07.1009,Lamper Kidul,Semarang Selatan,Lamper Tengah,2,0,0,0,1,88.8,Sporadis
+75,33.74.07,33.74.07.1008,Lamper Lor,Semarang Selatan,Lamper Tengah,5,1,0,0,0,90.02,Potensial
+76,33.74.07,33.74.07.1010,Lamper Tengah,Semarang Selatan,Lamper Tengah,8,2,0,8,0,94.82,Sporadis
+77,33.74.09,33.74.09.1006,Lempongsari,Gajah Mungkur,Pegandan,3,0,0,1,0,93.81,Sporadis
+78,33.74.16,33.74.16.1006,Mangkang Kulon,TUGU,Mangkang,0,0,0,0,1,96.5,Sporadis
+79,33.74.16,33.74.16.1005,Mangkang Wetan,TUGU,Mangkang,3,2,0,0,0,97.5,Bebas
+80,33.74.10,33.74.10.1003,Mangunharjo (tbl),Tembalang,Kedung Mundu,6,2,1,3,7,94.87,Endemis
+81,33.74.16,33.74.16.1007,Mangunharjo (Tugu),TUGU,Mangkang,1,0,0,1,0,95.65,Sporadis
+82,33.74.12,33.74.12.1002,Mangunsari,Gunungpati,Gunung Pati,2,0,1,1,1,94.63,Endemis
+83,33.74.13,33.74.13.1002,Manyaran,Semarang Barat,Manyaran,3,4,0,2,5,94.38,Sporadis
+84,33.74.10,33.74.10.1001,Meteseh,Tembalang,Rowosari,20,12,3,15,15,98.4,Endemis
+85,33.74.14,33.74.14.1008,Mijen,Mijen,Mijen,0,0,1,4,4,98.58,Endemis
+86,33.74.01,33.74.01.1001,Miroto,Semarang Tengah,Miroto,1,0,0,0,1,71.98,Sporadis
+87,33.74.03,33.74.03.1003,Mlatibaru,Semarang Timur,Karangdoro,1,2,0,0,0,91.35,Potensial
+88,33.74.03,33.74.03.1005,Mlatiharjo,Semarang Timur,Bugangan,0,0,0,1,1,94.72,Sporadis
+89,33.74.07,33.74.07.1004,Mugassari,Semarang Selatan,Pandanaran,2,0,0,0,1,86.92,Sporadis
+90,33.74.06,33.74.06.1005,Muktiharjo Kidul,Pedurungan,Tlogosari Kulon,4,3,2,1,1,97.7,Endemis
+91,33.74.05,33.74.05.1009,Muktiharjo Lor,Genuk,Genuk,0,1,0,1,0,95.29,Sporadis
+92,33.74.14,33.74.14.1011,Ngadirgo,Mijen,Mijen,2,0,0,1,3,98.16,Sporadis
+93,33.74.15,33.74.15.1007,Ngaliyan,Ngalian,Ngalian,3,2,3,4,3,97.39,Endemis
+94,33.74.13,33.74.13.1001,Ngemplak Simongan,Semarang Barat,Ngemplak Simongan,9,4,1,4,2,93.99,Endemis
+95,33.74.11,33.74.11.1008,Ngesrep,Banyumanik,Ngesrep,5,1,1,7,0,94.98,Sporadis
+96,33.74.12,33.74.12.1007,Ngijo,Gunungpati,Sekaran,1,0,0,0,1,94.24,Sporadis
+97,33.74.12,33.74.12.1005,Nongkosawit,Gunungpati,Gunung Pati,0,0,1,1,1,92.31,Endemis
+98,33.74.11,33.74.11.1010,Padangsari,Banyumanik,Padangsari,4,1,1,4,3,97.25,Endemis
+99,33.74.12,33.74.12.1001,Pakintelan,Gunungpati,Gunung Pati,0,0,0,1,1,94.53,Sporadis
+100,33.74.06,33.74.06.1011,Palebon,Pedurungan,Tlogosari Wetan,5,1,5,6,1,95.71,Endemis
+101,33.74.04,33.74.04.1006,Pandean Lamper,Gayamsari,Gayamsari,1,2,1,3,6,97.82,Endemis
+102,33.74.02,33.74.02.1007,Panggung Kidul,Semarang Utara,Bulu Lor,3,0,0,1,0,97.07,Sporadis
+103,33.74.02,33.74.02.1006,Panggung Lor,Semarang Utara,Bulu Lor,0,4,0,1,0,97.84,Sporadis
+104,33.74.12,33.74.12.1008,Patemon,Gunungpati,Sekaran,2,3,0,1,1,96.49,Sporadis
+105,33.74.11,33.74.11.1004,Pedalangan,Banyumanik,Padangsari,2,3,4,3,2,93.75,Endemis
+106,33.74.06,33.74.06.1008,Pedurungan Kidul,Pedurungan,Tlogosari Wetan,7,3,1,3,8,91.44,Endemis
+107,33.74.06,33.74.06.1009,Pedurungan Lor,Pedurungan,Tlogosari Wetan,4,2,0,3,3,96.26,Sporadis
+108,33.74.06,33.74.06.1010,Pedurungan Tengah,Pedurungan,Tlogosari Wetan,4,5,0,7,1,94.49,Sporadis
+109,33.74.01,33.74.01.1013,Pekunden,Semarang Tengah,Miroto,1,0,0,0,0,95.68,Bebas
+110,33.74.01,33.74.01.1014,Pendrikan Kidul,Semarang Tengah,Poncol,0,1,0,0,0,97.51,Bebas
+111,33.74.01,33.74.01.1015,Pendrikan Lor,Semarang Tengah,Poncol,2,0,0,2,2,95.92,Sporadis
+112,33.74.06,33.74.06.1001,Penggaron Kidul,Pedurungan,Tlogosari Wetan,4,3,2,0,2,96.76,Sporadis
+113,33.74.05,33.74.05.1008,Penggaron Lor,Genuk,Bangetayu,3,0,0,0,0,92.78,Potensial
+114,33.74.14,33.74.14.1014,Pesantren,Mijen,Mijen,0,1,0,0,0,97.02,Bebas
+115,33.74.07,33.74.07.1007,Peterongan,Semarang Selatan,Lamper Tengah,1,2,0,3,0,91.97,Sporadis
+116,33.74.09,33.74.09.1007,Petompon,Gajah Mungkur,Pegandan,0,1,1,0,0,94.62,Sporadis
+117,33.74.12,33.74.12.1003,Plalangan,Gunungpati,Gunung Pati,0,0,0,0,0,94.95,Potensial
+118,33.74.06,33.74.06.1006,Plamongansari,Pedurungan,Tlogosari Wetan,4,2,0,5,5,94.52,Sporadis
+119,33.74.07,33.74.07.1005,Pleburan,Semarang Selatan,Pandanaran,2,1,0,1,0,94.56,Sporadis
+120,33.74.02,33.74.02.1003,Plombokan,Semarang Utara,Bulu Lor,1,0,0,2,1,73.36,Sporadis
+121,33.74.15,33.74.15.1002,Podorejo,Ngalian,Ngalian,1,0,0,0,0,96.53,Bebas
+122,33.74.12,33.74.12.1006,Pongangan,Gunungpati,Gunung Pati,0,0,0,1,0,96.19,Sporadis
+123,33.74.11,33.74.11.1001,Pudak Payung,Banyumanik,Pudak Payung,7,4,4,5,6,94.47,Endemis
+124,33.74.01,33.74.01.1011,Purwodinatan,Semarang Tengah,Poncol,3,2,0,0,0,95.98,Bebas
+125,33.74.14,33.74.14.1005,Purwosari (Mijen),Mijen,Karangmalang,0,0,0,0,2,93.48,Sporadis
+126,33.74.02,33.74.02.1004,Purwosari (Smg. Ut),Semarang Utara,Bulu Lor,1,1,1,1,1,96.82,Endemis
+127,33.74.15,33.74.15.1004,Purwoyoso,Ngalian,Purwoyoso,6,5,0,10,5,93.66,Sporadis
+128,33.74.16,33.74.16.1004,Randugarut,TUGU,Karanganyar,0,1,0,1,0,96.89,Sporadis
+129,33.74.07,33.74.07.1001,Randusari,Semarang Selatan,Pandanaran,0,1,0,4,2,87.04,Sporadis
+130,33.74.03,33.74.03.1002,Rejomulyo,Semarang Timur,Karangdoro,0,0,1,0,0,90.86,Sporadis
+131,33.74.03,33.74.03.1008,Rejosari,Semarang Timur,Halmahera,1,5,0,0,2,86.08,Sporadis
+132,33.74.10,33.74.10.1002,Rowosari,Tembalang,Rowosari,8,1,0,12,6,91.2,Sporadis
+133,33.74.12,33.74.12.1011,Sadeng,Gunungpati,Gunung Pati,2,0,0,2,3,92.93,Sporadis
+134,33.74.13,33.74.13.1010,Salaman Mloyo,Semarang Barat,Karangayu,0,0,0,1,0,93.09,Sporadis
+135,33.74.04,33.74.04.1004,Sambirejo,Gayamsari,Gayamsari,3,0,1,1,3,93.71,Endemis
+136,33.74.10,33.74.10.1012,Sambiroto,Tembalang,Kedung Mundu,4,6,0,8,3,93.44,Sporadis
+137,33.74.09,33.74.09.1004,Sampangan,Gajah Mungkur,Pegandan,1,2,1,1,2,95.01,Endemis
+138,33.74.03,33.74.03.1007,Sarirejo,Semarang Timur,Halmahera,4,1,1,2,1,90.75,Endemis
+139,33.74.04,33.74.04.1003,Sawah Besar,Gayamsari,Gayamsari,2,2,0,0,0,98.43,Bebas
+140,33.74.12,33.74.12.1009,Sekaran,Gunungpati,Sekaran,0,0,0,5,2,87.73,Sporadis
+141,33.74.01,33.74.01.1007,Sekayu,Semarang Tengah,Poncol,2,0,0,0,2,95.57,Sporadis
+142,33.74.05,33.74.05.1001,Sembungharjo,Genuk,Bangetayu,3,4,0,7,0,97.53,Sporadis
+143,33.74.10,33.74.10.1010,Sendang Guwo,Tembalang,Kedung Mundu,30,4,0,22,3,93.58,Sporadis
+144,33.74.10,33.74.10.1011,Sendang Mulyo,Tembalang,Kedung Mundu,17,11,2,26,14,93.79,Endemis
+145,33.74.04,33.74.04.1005,Siwalan,Gayamsari,Gayamsari,2,0,0,3,2,88.08,Sporadis
+146,33.74.11,33.74.11.1006,Srondol Kulon,Banyumanik,Srondol,8,0,1,2,1,90.96,Endemis
+147,33.74.11,33.74.11.1007,Srondol Wetan,Banyumanik,Srondol,8,3,2,5,4,90.17,Endemis
+148,33.74.12,33.74.12.1010,Sukorejo,Gunungpati,Sekaran,0,5,3,8,7,94.35,Endemis
+149,33.74.11,33.74.11.1011,Sumurboto,Banyumanik,Ngesrep,7,2,1,3,2,95.93,Endemis
+150,33.74.12,33.74.12.1014,Sumurrejo,Gunungpati,Gunung Pati,2,0,0,0,1,97.59,Sporadis
+151,33.74.15,33.74.15.1008,Tambakaji,Ngalian,Tambakaji,4,1,0,8,6,95.75,Sporadis
+152,33.74.13,33.74.13.1004,Tambakharjo,Semarang Barat,Lebdosari,0,0,0,1,0,95.28,Sporadis
+153,33.74.04,33.74.04.1001,Tambakrejo,Gayamsari,Gayamsari,1,0,1,1,0,91.61,Sporadis
+154,33.74.14,33.74.14.1006,Tambangan,Mijen,Mijen,0,0,0,1,4,94.68,Sporadis
+155,33.74.10,33.74.10.1008,Tandang,Tembalang,Kedung Mundu,16,10,1,14,9,76.62,Endemis
+156,33.74.02,33.74.02.1008,Tanjungmas,Semarang Utara,Bandarharjo,2,5,1,6,3,87.64,Endemis
+157,33.74.13,33.74.13.1015,Tawang Mas,Semarang Barat,Krobokan,1,0,0,0,0,89.8,Potensial
+158,33.74.13,33.74.13.1014,Tawang Sari,Semarang Barat,Krobokan,0,1,1,0,0,98.06,Sporadis
+159,33.74.08,33.74.08.1006,Tegalsari,Candisari,Kagok,4,2,0,11,3,92.41,Sporadis
+160,33.74.10,33.74.10.1006,Tembalang,Tembalang,Rowosari,7,4,2,0,1,97.45,Sporadis
+161,33.74.05,33.74.05.1012,Terboyo Kulon,Genuk,Genuk,0,1,0,0,0,96.57,Bebas
+162,33.74.05,33.74.05.1013,Terboyo Wetan,Genuk,Genuk,0,0,0,0,0,93.15,Potensial
+163,33.74.11,33.74.11.1009,Tinjomoyo,Banyumanik,Ngesrep,0,1,0,2,1,95.7,Sporadis
+164,33.74.06,33.74.06.1002,Tlogomulyo,Pedurungan,Tlogosari Wetan,4,2,2,7,2,98.5,Endemis
+165,33.74.06,33.74.06.1004,Tlogosari Kulon,Pedurungan,Tlogosari Kulon,5,7,4,3,4,97.15,Endemis
+166,33.74.06,33.74.06.1003,Tlogosari Wetan,Pedurungan,Tlogosari Wetan,6,3,0,5,0,93.61,Sporadis
+167,33.74.05,33.74.05.1007,Trimulyo,Genuk,Genuk,1,0,0,0,0,93.49,Potensial
+168,33.74.16,33.74.16.1002,Tugurejo,TUGU,Karanganyar,2,2,0,0,1,91.39,Sporadis
+169,33.74.15,33.74.15.1010,Wates,Ngalian,Ngalian,1,0,0,0,1,97.08,Sporadis
+170,33.74.07,33.74.07.1006,Wonodri,Semarang Selatan,Pandanaran,1,2,1,4,1,92.31,Endemis
+171,33.74.14,33.74.14.1007,Wonolopo,Mijen,Mijen,1,0,0,4,4,96.75,Sporadis
+172,33.74.15,33.74.15.1009,Wonosari,Ngalian,Tambakaji,3,1,1,4,3,95.36,Endemis
+173,33.74.08,33.74.08.1007,Wonotingal,Candisari,Kagok,1,3,0,4,0,85.81,Sporadis
